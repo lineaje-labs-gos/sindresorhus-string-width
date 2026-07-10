@@ -60,5 +60,11 @@
   "devDependencies": {
     "ava": "*",
     "xo": "*"
+  },
+  "overrides": {
+    "ansi-regex": ">=3.0.1"
+  },
+  "resolutions": {
+    "ansi-regex": ">=3.0.1"
   }
 }
